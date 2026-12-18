@@ -2,7 +2,7 @@
 
 <img alt="EasyGateway Demo" src="eg-demo.gif" width="600" />
 
-[![Tests](https://img.shields.io/github/actions/workflow/status/MarkLevkovich/easy_gateway/test.yml?branch=main&label=tests)](https://github.com/MarkLevkovich/easy_gateway/actions)
+[![Tests](https://img.shields.io/github/actions/workflow/status/levk-m/easy_gateway/test.yml?branch=main&label=tests)](https://github.com/MarkLevkovich/easy_gateway/actions)
 
 ### Features (MVP)
 
@@ -12,12 +12,14 @@
 - Built-in middleware: rate limiting, request logging
 - CORS support
 - Simple admin panel with Basic Auth
-- CLI tool: `easy-gateway`
 
 ### Quick Start
 
 ```bash
 pip install easy-gateway
+
+# or better
+uv tool install easy-gateway
 ```
 
 Create a minimal `gateway.yaml`:
@@ -59,7 +61,7 @@ The config path is controlled by the `CONFIG_PATH` env var (defaults to `/easy-g
 
 ### Documentation
 
-Full configuration reference, caching details, admin panel usage, and production examples are in the **[Wiki](https://github.com/MarkLevkovich/easy_gateway/wiki)**.
+Full configuration reference, caching details, admin panel usage, and production examples are in the **[Wiki](https://github.com/levk-m/easy_gateway/wiki)**.
 
 ### Requirements
 
@@ -70,6 +72,3 @@ Full configuration reference, caching details, admin panel usage, and production
 
 This project is in early development. Issues, suggestions, and pull requests are welcome.
 
-### License
-
-MIT

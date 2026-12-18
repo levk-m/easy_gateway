@@ -5,10 +5,10 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "easy-gateway"
 version = "0.2.0"
-description = "Simple to use and fast Gateway for python developers"
+description = "Simple to use api-gateway for python developers"
 readme = "README.md"
 authors = [
-    {name = "Mark", email = "levmarkpost@gmail.com"}
+    {name = "Mark", email = "mark.levk@pm.me"}
 ]
 
 license = {text = "MIT"}
@@ -49,7 +49,7 @@ indent-style = "space"
 easy-gateway = "easy_gateway.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/MarkLevkovich/easy_gateway"
+Homepage = "https://github.com/levk-m/easy_gateway"
 
 
 [project.optional-dependencies]
