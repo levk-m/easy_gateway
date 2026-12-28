@@ -192,8 +192,14 @@ async def test_catch_all_returns_cached_response(configured_gateway, monkeypatch
         )
         await gateway._setup_cache()
 
+    class FakeTransport(httpx.AsyncBaseTransport):
+        async def handle_async_request(self, request):
+            raise AssertionError("upstream should not be called on cache hit")
+
     async with await _client(gateway) as client:
+        gateway.client = httpx.AsyncClient(transport=FakeTransport())
         resp = await client.get("/users")
+        await gateway.client.aclose()
 
     assert resp.status_code == 201
     assert resp.content == b"cached-body"

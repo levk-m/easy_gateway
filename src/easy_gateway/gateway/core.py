@@ -209,6 +209,8 @@ class EasyGateway:
             include_in_schema=False,
         )
         async def catch_all(request: Request, catch_path: str):
+            if not self.client:
+                raise RuntimeError("HTTP client is not initialized")
             logger.debug(f"HANDLER CALLED: {request.method} {catch_path}")
             request, middleware_response = await process_request_middleware(
                 self.middlewares, request

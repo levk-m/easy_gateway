@@ -1,12 +1,11 @@
-from fastapi import Request
-from fastapi import Response as FastAPIResponse
+from fastapi import Request, Response
+
+# from fastapi import Response as FastAPIResponse
 
 
 class Middleware:
-    async def before_request(self, req: Request) -> Request:
+    async def before_request(self, req: Request) -> Request | Response:
         return req
 
-    async def after_response(
-        self, req: Request, res: FastAPIResponse
-    ) -> FastAPIResponse:
+    async def after_response(self, req: Request, res: Response) -> Response:
         return res
