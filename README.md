@@ -11,7 +11,7 @@
 - Redis-backed per-route caching with automatic invalidation on mutations
 - Built-in middleware: rate limiting, request logging
 - CORS support
-- Simple admin panel with Basic Auth
+- [Simple admin panel with Basic Auth](https://github.com/levk-m/easy_gateway/blob/main/admin_preview.png)
 
 ### Quick Start
 
